@@ -1,3 +1,0 @@
-method,k,n_error,error_rate,error_rate_pct,diff_vs_baseline_pp
-duc_random_k100,100,8,0.08,8.0,0.0
-duc_proposed_k100,100,90,0.9,90.0,82.0
