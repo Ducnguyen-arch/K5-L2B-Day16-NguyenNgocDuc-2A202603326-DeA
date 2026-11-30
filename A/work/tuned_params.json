@@ -1,0 +1,16 @@
+{
+ "params": {
+  "zoom_conf": 0.1,
+  "match_iou": 0.1,
+  "size_factor": 1.0,
+  "w_low": 0.5,
+  "low_min": 0.05
+ },
+ "dev_images": 1566,
+ "dev_failures": 204,
+ "dev_base_rate": 0.13026819923371646,
+ "k_dev": 68,
+ "dev_AP": 0.4549,
+ "dev_P_at_Kdev": 0.5735,
+ "n_combos": 441
+}
