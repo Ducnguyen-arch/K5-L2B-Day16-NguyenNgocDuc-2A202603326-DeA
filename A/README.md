@@ -78,28 +78,21 @@ Kết quả ví dụ: đối chứng 0/2, cách của nhóm 1/2, chênh lệch *
 
 ## Khung báo cáo nộp bài
 
-Điền nội dung thật dưới từng mục sau.
+Báo cáo chi tiết: [A/REPORT.md](REPORT.md).
 
-### Vấn đề và nghiên cứu
+### Thông tin tóm tắt để nộp bài
 
-[Nêu phạm vi, giả thuyết, ít nhất một tài liệu kỹ thuật đáng tin cậy đã đọc và lý do chọn phương pháp.]
-
-### Dữ liệu và quyền sử dụng
-
-[Nêu lý do chọn dữ liệu, cách chia tập, số mẫu hoặc số cảnh và những giới hạn. Ghi quyền của dữ liệu, nhãn và mô hình nếu dùng. Nếu tự thu dữ liệu, mô tả cách xin đồng ý, bảo vệ người tham gia và giới hạn quyền xem. Ghi rõ nguồn nếu dùng dữ liệu diễn cảnh hoặc mô phỏng.]
-
-### Cài đặt và chạy lại
-
-[Ghi phiên bản thư viện, lệnh hoặc thứ tự ô notebook, cấu hình và một bước có thể chạy lại khi demo.]
-
-### Đối chứng và kết quả
-
-[Nêu đối chứng, điều kiện so sánh, bảng kết quả, đơn vị đếm và đường dẫn tới bằng chứng. Ghi tử số và mẫu số với các tỷ lệ.]
-
-### Phân tích lỗi và bước tiếp theo
-
-[Mô tả ít nhất một ca sai hoặc một giới hạn của phương pháp. Nêu cách xử lý hoặc cách kiểm chứng tiếp.]
-
-### Demo và đóng góp
-
-[Ghi mỗi thành viên làm gì, bước đã demo và lời giải thích một ca sai. Nếu có thử thách bổ sung, dẫn tới phần minh chứng.]
+- **Mô hình phát hiện (pretrained):** Torchvision ssdlite320_mobilenet_v3_large, trọng số COCO (SSDLite320_MobileNet_V3_Large_Weights.DEFAULT / file data/model.pth). Lớp person (label 1), SCORE_THR=0.5, IOU_THR=0.5, seed 42. Đây là mô hình **train sẵn**, dự án không huấn luyện lại detector.
+- **Đối tượng lỗi:** GT bbox person có w*h < 32*32, bỏ iscrowd=1. Ảnh lỗi = có ít nhất 1 người nhỏ không khớp detection nào với IoU >= 0.5.
+- **Dữ liệu:** COCO val2017 gồm 5.000 ảnh. Sau khi chạy detector và tính nhãn, tách theo cụm ảnh trùng lặp pHash (seed 42): dev = 1.250 ảnh (200 lỗi), pool = 3.750 ảnh (612 lỗi). Pool giấu nhãn trong image_table_public.csv.
+- **Bảng ảnh có người (báo cáo):** 
+esults/person_images.csv gồm 2.693 ảnh có >= 1 người GT, trong đó 814 ảnh có người nhỏ. Bảng này chỉ để thống kê, không dùng để chọn ảnh.
+- **Phương pháp đề xuất:** trích 62 đặc trưng từ detections.json / detections_raw.json (đặc biệt là số box điểm thap 0.05-0.5 và box nho), cộng them do tuong dong embedding. Huan luyen Logistic Regression + Gradient Boosting tren dev; trong so hop nhat chon bang CV tren dev. Khong doc nhan pool.
+- **Ket qua (K=100, seed 42):** baseline ngau nhien 8/100 = 8,0%; de xuat 90/100 = 90,0%; chenh +82 diem phan tram (gap 11,25 lan). AUC pool = 0,9088, AP = 0,6983; AUC dev = 0,879. Bang chứng: 
+esults/evaluation.csv, 
+esults/compare.png, 
+esults/fig_*.png, A/evidence/selected.csv (200 dong), A/data_manifest.csv (12 dong).
+- **Minh hoa:** 3 anh dung 488592, 74646, 406611; 3 anh sai 154087, 561958, 133244.
+- **Quyen su dung:** COCO theo Terms of Use / CC BY 4.0 cho annotation; trong so PyTorch BSD-3-Clause; share_allowed=no cho anh goc.
+- **Chay lai (khong can commit):** python scripts/select_duc_random.py --k 100; python scripts/select_duc_proposed.py --k 100; python scripts/evaluate.py --selections selections/duc_random_k100.csv selections/duc_proposed_k100.csv --k 100.
+- **Giai thich 5 dong:** (1) Dev co nhan hoc dau vet loi cua detector, khong dung nhan pool; (2) dau vet manh nhat la nhieu box nguoi diem thap duoi 0,5 va box dien tich rat nho; (3) Logistic Regression + Gradient Boosting du doan xac suat anh loi tren dev; (4) cong do giong embedding giua pool va dev da biet loi; (5) trong so hop nhat chon bang CV tren dev, lay 100 anh diem cao nhat.

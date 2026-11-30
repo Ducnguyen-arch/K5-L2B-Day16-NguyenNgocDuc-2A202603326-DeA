@@ -1,1 +1,13 @@
 sample_id,source_name,source_url,source_version,source_item_id,access_date,license_ref,rights_status,approved_use,rights_checked_on,rights_checked_by,share_allowed,transformations,checksum,role,group_id
+2006,COCO val2017,https://cocodataset.org/#download,val2017,2006,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-2006
+4134,COCO val2017,https://cocodataset.org/#download,val2017,4134,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-4134
+13348,COCO val2017,https://cocodataset.org/#download,val2017,13348,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-13348
+1675,COCO val2017,https://cocodataset.org/#download,val2017,1675,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-1675
+17031,COCO val2017,https://cocodataset.org/#download,val2017,17031,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-17031
+22396,COCO val2017,https://cocodataset.org/#download,val2017,22396,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-22396
+488592,COCO val2017,https://cocodataset.org/#download,val2017,488592,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-488592
+74646,COCO val2017,https://cocodataset.org/#download,val2017,74646,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-74646
+406611,COCO val2017,https://cocodataset.org/#download,val2017,406611,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-406611
+154087,COCO val2017,https://cocodataset.org/#download,val2017,154087,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-154087
+561958,COCO val2017,https://cocodataset.org/#download,val2017,561958,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-561958
+133244,COCO val2017,https://cocodataset.org/#download,val2017,133244,2026-11-30,COCO Terms of Use (CC BY 4.0 for annotations),allowed,lab research/education,2026-11-30,Nguyen Ngoc Duc,no,none,,pool,scene-133244

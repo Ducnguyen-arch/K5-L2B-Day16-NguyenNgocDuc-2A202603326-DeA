@@ -1,22 +1,22 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "NHOM-DE-A-NDD",
   "track": "A",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "COCO-val2017-split-pool-3750",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
-      "seed": null
+      "name": "Chon ngau nhien K anh (seed=42)",
+      "seed": 42
     },
     "proposed": {
-      "name": "",
-      "seed": null
+      "name": "Detector-behavior + embedding (logistic/GBM + nearest-error)",
+      "seed": 42
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": null,
-    "target_failure": ""
+    "split_rule": "Chia theo cum anh trung lap pHash (seed=42), dev=1250, pool=3750, khong share anh trung lap giua 2 tap.",
+    "verification_rule": "Mo nhan ground_truth.csv SAU khi chot danh sach. Nguoi nho: GT bbox w*h<32*32, bo iscrowd=1. Lo i: co >=1 nguoi nho co IoU<0.5 voi moi detection person score>=0.5 cua SSDlite320 MobileNetV3.",
+    "k": 100,
+    "target_failure": "Anh co >= 1 nguoi nho (>=(1) GT person bbox w*h<32*32) ma detector SSDlite bo sot (IoU < 0.5)."
   }
 }
