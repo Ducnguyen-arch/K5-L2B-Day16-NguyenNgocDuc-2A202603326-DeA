@@ -36,7 +36,7 @@ Ca sai ví dụ image_id=154087: detector trả về nhiều khung điểm thấ
 
 ### Demo và đóng góp
 
-Người 1 (Nguyễn Ngọc Đức): xây dựng pipeline dữ liệu dùng chung (SSDlite + embedding + tách dev/pool), baseline ngẫu nhiên, phương pháp đề xuất, script đánh giá và minh hoạ; giải thích được ca sai ở trên bằng cách mở `results/fig_154087.png` và chỉ ra khung điểm thấp không phải người nhỏ. Các thành viên khác đảm nhận embedding/heuristic/evaluate/visualize theo bản chia việc. Bước demo: chạy 4 lệnh ở mục "Cài đặt và chạy lại", xem bảng `results/evaluation.csv` và 6 ảnh minh hoạ.
+(2A202603326,2A202604065,2A202603246,2A202603233,2A202603343): xây dựng pipeline dữ liệu dùng chung (SSDlite + embedding + tách dev/pool), baseline ngẫu nhiên, phương pháp đề xuất, script đánh giá và minh hoạ; giải thích được ca sai ở trên bằng cách mở `results/fig_154087.png` và chỉ ra khung điểm thấp không phải người nhỏ. Các thành viên khác đảm nhận embedding/heuristic/evaluate/visualize theo bản chia việc. Bước demo: chạy 4 lệnh ở mục "Cài đặt và chạy lại", xem bảng `results/evaluation.csv` và 6 ảnh minh hoạ.
 
 ### Giải thích 5 dòng về phương pháp (bắt buộc)
 
